@@ -1,0 +1,1213 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<main class="main">
+    <div class="page-title">
+        <h1>Dashboard Overview</h1>
+        <div class="controls">
+            <input class="form-control search-input" placeholder="Search..." />
+            <button class="btn btn-outline-secondary">Notifications</button>
+            <button class="btn btn-danger">Export Data</button>
+        </div>
+    </div>
+    <br>
+
+    <div class="metrics-wrapper mb-3">
+        <h4><img src="red-dot.png" alt=""> Live Metrics <span class="small p-1 rounded-pill real-time">Real-time</span></h4>
+        <div class="metrics-grid metrics-tight">
+
+            <!-- CARD 1 -->
+            <div class="metric-fixed-size metric-live">
+                <div class="metric-header">
+                    <img src="~/img/Camera.png " width="20" height="20" alt="" />
+                    <span class="live-pill">LIVE</span>
+                </div>
+
+                <div class="metric-title metric-red">
+                    Live Streams
+                    <span class="metric-sub">(Real-time)</span>
+                </div>
+
+                <div class="metric-value metric-red">12</div>
+                <div class="metric-foot metric-red">7 Sellers · 5 Creators</div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="metric-fixed-size metric-purple">
+                <div class="metric-header">
+                    <img src="~/img/Concurent Viewers.png" width="20" height="20" alt="" />
+                    <img src="~/img/Zig.png" width="20" height="20" alt="" />
+                </div>
+
+                <div class="metric-value metric-purple-text">8,234</div>
+                <div class="metric-title metric-purple-text">Concurrent Viewers</div>
+                <div class="metric-foot metric-purple-text">Across all live streams</div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="metric-fixed-size metric-green">
+                <div class="metric-header">
+                    <img src="~/img/DD.png" width="20" height="20" alt="" />
+                    <img src="~/img/ZZ.png" width="20" height="20" alt="" />
+                </div>
+
+                <div class="metric-title metric-green-text">Gross Merchandise Value</div>
+                <div class="metric-value metric-green-text">₦3.46M</div>
+                <div class="metric-foot metric-green-text">Net: ₦2.1M</div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="metric-fixed-size metric-blue">
+                <div class="metric-header">
+                    <img src="~/img/PP.png" width="20" height="20" alt="" />
+                    <img src="~/img/Blue.png" width="20" height="20" alt="" />
+                </div>
+
+                <div class="metric-title metric-blue-text">New Registrations</div>
+                <div class="metric-value metric-blue-text">127</div>
+                <div class="metric-foot metric-blue-text">Today's sign-ups</div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="metrics-grid mb-3">
+
+        <!-- NEW CARD 1 -->
+        <div class="metric-fixed-size bg-white p-4 metric-card-rounded">
+            <div class="d-flex justify-content-between">
+                <img src="~/img/H2.png" width="30" height="30" alt=""
+                     class="metric-icon icon-purple" />
+                <span></span>
+            </div>
+
+            <div>Total users</div>
+
+            <div class="fw-bold fs-3">
+                13,585
+                <span class="metric-subtext">
+                    <br>234 new today
+                </span>
+            </div>
+
+            <div class="metric-link">View details</div>
+        </div>
+
+        <!-- NEW CARD 2 -->
+        <div class="metric-fixed-size bg-white p-4 metric-card-rounded">
+            <div class="d-flex justify-content-between">
+                <img src="~/img/tr.png" width="30" height="30" alt=""
+                     class="metric-icon icon-green" />
+                <span></span>
+            </div>
+
+            <div>Total revenue</div>
+
+            <div class="fw-bold fs-3">
+                ₦125.84M
+                <span class="metric-subtext">
+                    <br>₦629k commision
+                </span>
+            </div>
+
+            <div class="metric-link">View details</div>
+        </div>
+
+        <!-- NEW CARD 3 -->
+        <div class="metric-fixed-size bg-white p-4 metric-card-rounded">
+            <div class="d-flex justify-content-between">
+                <img src="~/img/to.png" width="30" height="30" alt=""
+                     class="metric-icon icon-blue" />
+                <span></span>
+            </div>
+
+            <div class="metric-title-light">Total Orders</div>
+
+            <div class="fw-bold fs-3">
+                45,678
+                <span class="metric-subtext">
+                    <br>₦2,756 avg value
+                </span>
+            </div>
+
+            <div class="metric-link">View details</div>
+        </div>
+
+        <!-- NEW CARD 4 -->
+        <div class="metric-fixed-size bg-white p-4 metric-card-rounded">
+            <div class="d-flex justify-content-between">
+                <img src="~/img/Ls.png" height="30" alt=""
+                     class="metric-icon icon-red" />
+                <span></span>
+            </div>
+
+            <div>Live Streams</div>
+
+            <div class="fs-3 fw-bold">
+                12
+                <span class="metric-subtext">
+                    <br>1859 total events
+                </span>
+            </div>
+
+            <div class="metric-link">View details</div>
+        </div>
+
+    </div>
+    </div>
+
+
+    <div class="metrics-grid mb-3">
+
+        <!--  2nd NEW CARD 1 -->
+        <div class="metric-fixed-size bg-white p-4 rounded-4">
+            <div class="d-flex justify-content-between"><img src="~/img/h3.png" height="30px" alt="" class="p-1 metric-icon" style="background-color: #2B7FFF;"><span> </span></div>
+            <div class="mb-3">Total buyers</div>
+            <div class="fw-bold fs-6 mb-3">12,453 <span class="small"><br>active shoppers on platform</span></div>
+            <div class="fs-6 pink">View all buyers</div>
+        </div>
+
+        <!-- 2nd NEW CARD 2-->
+        <div class="metric-fixed-size bg-white p-4 rounded-4">
+            <div class="d-flex justify-content-between"><img src="~/img/ICN.png" height="30px" alt="" class="p-1 metric-icon" alt="" style="background-color: #9810FA;" /><span> </span></div>
+
+            <div>
+                Total sellers
+            </div>
+            <div class="fw-bold fs-3">834 <span class="small"><br>8945 products listed</span></div>
+            <div class="fs-6 pink">View all sellers ></div>
+        </div>
+
+
+        <!-- 2nd  NEW CARD 3 -->
+        <div class="metric-fixed-size bg-white p-4 rounded-4">
+
+            <div class="d-flex justify-content-between"><img src="~/img/TV.png" height="30px" alt="" class="p-1 metric-icon icon-green" alt="" /><span> </span></div>
+
+            <div>
+                Total Creators
+            </div>
+            <div class="fw-bold fs-3">256 <span class="small"><br>1,859 streams hosted</span></div>
+            <div class="fs-6 pink">View all creators ></div>
+        </div>
+
+
+        <!--  2nd  NEW CARD 4 -->
+        <div class="metric-fixed-size bg-white p-4 rounded-4">
+            <div class="d-flex justify-content-between"><img src="~/img/STR.png" height="30px" alt="" class="p-1 metric-icon" alt="" style="background-color:#E60076 ;" /><span> </span></div>
+
+            <div>
+                Total Celebrities
+            </div>
+            <div class="fw-bold fs-3">42 <span class="small"><br>premium verified accounts</span></div>
+            <div class="pink fs-6">View all celebrities ></div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- SECOND SECTION -->
+    <div class="metrics-grid mb-3">
+
+        <!-- PLATFORM HEALTH -->
+        <div class="metric-fixed-size bg-white p-4 rounded-4">
+            <div class="d-flex justify-content-between fw-semibold">Platform Health <span><img src="~/img/zi.png" width="20" height="20" /></span></div>
+
+            <div class="mt-3 fs-6">Active Users</div>
+            <div class="w-100 rounded-3 mt-1" style="height:6px; background:#e5e7eb;"><div class="rounded-3 icon-green" style="width:90.1%; height:6px;"></div></div>
+            <div class="small t-green">90.1%</div>
+
+            <div class="mt-3 fs-6">Order Fulfillment</div>
+            <div class="w-100 rounded-3 mt-1" style="height:6px; background:#e5e7eb;"><div class="rounded-3" style="width:96.3%; height:6px; background:#2962FF;"></div></div>
+            <div class="small" style="color:#2962FF;">96.3%</div>
+            <div class="mt-3 fs-6">Support Satisfaction</div>
+            <div class="w-100 rounded-3 mt-1" style="height:6px; background:#e5e7eb;"><div class="rounded-3" style="width:47%; height:6px; background:#9C27B0;"></div></div>
+            <div class="small" style="color:#9C27B0;">4.7 / 5.0</div>
+        </div>
+
+        <!-- PENDING ACTIONS -->
+        <div class="metric-fixed-size bg-white p-3 rounded-4">
+            <div style="color:black; font-weight:600; display:flex; justify-content:space-between;">Pending Actions <span><img src="~/img/pi.png" width="20" height="20"></span></div>
+
+            <div style="margin-top:15px; padding:10px; border-radius:10px; background:#FFF7E6; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/p.png" width="20" height="20" style="margin-right:8px;"> Pending Orders</span>
+                <span style="color:#FF6D00; font-weight:700;">234</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#FFECEC; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/w.png" width="20" height="20" style="margin-right:8px;"> Pending Withdrawals</span>
+                <span style="color:#D32F2F; font-weight:700;">23</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#F7E9FF; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/pv.png" width="20" height="20" style="margin-right:8px;"> Products to Approve</span>
+                <span style="color:#7B1FA2; font-weight:700;">156</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#FFFBEA; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/open.png" width="20" height="20" style="margin-right:8px;"> Open Tickets</span>
+                <span style="color:#F9A825; font-weight:700;">34</span>
+            </div>
+        </div>
+
+        <!-- KYC APPROVALS -->
+        <div class="metric-fixed-size bg-white p-3 rounded-4">
+            <div style="color:black; font-weight:600; display:flex; justify-content:space-between;">KYC Approvals <span><img src="approved.png" width="20" height="20"></span></div>
+
+            <div style="margin-top:15px; padding:10px; border-radius:10px; background:#F4E7FF; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/Seller.png" width="20" height="20" style="margin-right:8px;"> Seller Approvals</span>
+                <span style="color:#AB47BC; font-weight:700;">23</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#E6FFE9; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/creator.png" width="20" height="20" style="margin-right:8px;"> Creator Approvals</span>
+                <span style="color:#43A047; font-weight:700;">34</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#FFEAF0; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/celebrity.png" width="20" height="20" style="margin-right:8px;"> Celebrity Approvals</span>
+                <span style="color:#E91E63; font-weight:700;">10</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#EAF2FF; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/verify.png" width="20" height="20" style="margin-right:8px;"> Total Verified</span>
+                <span style="color:#1565C0; font-weight:700;">984</span>
+            </div>
+        </div>
+
+        <!-- SECURITY ALERTS -->
+        <div class="metric-fixed-size bg-white p-3 rounded-4">
+            <div style="color:black; font-weight:600; display:flex; justify-content:space-between;">Security Alerts <span><img src="security.png" width="20" height="20"></span></div>
+
+            <div style="margin-top:15px; padding:10px; border-radius:10px; background:#FFECEC; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/ff.png" width="20" height="20" style="margin-right:8px;"> Fraud Alerts</span>
+                <span style="color:#D32F2F; font-weight:700;">8</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#FFF4E5; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/fg.png" width="20" height="20" style="margin-right:8px;"> Flagged Content</span>
+                <span style="color:#F57C00; font-weight:700;">23</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#F2F4F7; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/block.png" width="20" height="20" style="margin-right:8px;"> Blocked Users</span>
+                <span style="color:#424242; font-weight:700;">8</span>
+            </div>
+
+            <div style="margin-top:10px; padding:10px; border-radius:10px; background:#F2F4F7; display:flex; justify-content:space-between; align-items:center;">
+                <span style="display:flex; align-items:center;"><img src="~/img/sus.png" width="20" height="20" style="margin-right:8px;"> Suspended Users</span>
+                <span style="color:#424242; font-weight:700;">45</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+
+        <!-- Recent Orders -->
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-sm rounded-4 p-3" style="height: 100%;">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="mb-0 fw-bold">Recent Orders</h5>
+                    <a href="#" class="text-primary fw-semibold">View All</a>
+                </div>
+
+                <div class="p-3 border rounded-4 bg-light d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="fw-semibold text-muted small">ORD-2025-1234</div>
+                        <div class="">Kwame Osei • 2025-11-13</div>
+                        <div>14:30</div>
+                    </div>
+
+                    <div class="align-items-center mt-2">
+                        <div class="fw-bold">₦45,</div>
+                        <span class="badge rounded-pill" style="color: #ca3500; background-color: #ffedd4;">pending</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Top Selling Products -->
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-sm rounded-4 p-3">
+
+                <h5 class="fw-bold mb-3">Top Selling Products</h5>
+
+                <!-- Product Item -->
+                <div class="d-flex justify-content-between align-items-center mb-3" style="background-color: #f9fafb;">
+                    <div class="d-flex align-items-start">
+                        <span class="badge bg-primary text-white rounded-pill me-3">1</span>
+                        <div>
+                            <div class="fw-semibold">Ankara Dress</div>
+                            <div class="text-muted small">Fashion</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <div class="fw-bold">892 sold</div>
+                        <div class="text-success small">₦133k</div>
+                    </div>
+                </div>
+
+                <!-- Product Item -->
+                <div class="d-flex justify-content-between align-items-center mb-3" style="background-color: #f9fafb;">
+                    <div class="d-flex align-items-start">
+                        <span class="badge bg-primary text-white rounded-pill me-3">2</span>
+                        <div>
+                            <div class="fw-semibold">Wireless Headphones</div>
+                            <div class="text-muted small">Electronics</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <div class="fw-bold">567 sold</div>
+                        <div class="text-success small">₦99k</div>
+                    </div>
+                </div>
+
+                <!-- Product Item -->
+                <div class="d-flex justify-content-between align-items-center" style="background-color: #f9fafb;">
+                    <div class="d-flex align-items-start">
+                        <span class="badge bg-primary text-white rounded-pill me-3">3</span>
+                        <div>
+                            <div class="fw-semibold">African Print Scarf</div>
+                            <div class="text-muted small">Fashion</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <div class="fw-bold">445 sold</div>
+                        <div class="text-success small">₦66k</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+
+        <div class="row mt-4">
+
+            <!-- ====================== TOP SELLERS ====================== -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm rounded-4 overflow-hidden">
+
+                    <!-- Header -->
+                    <div style="
+                padding:14px 20px;
+                color:#fff;
+                font-weight:600;
+                font-size:16px;
+                background:linear-gradient(90deg, #AD46FF, #9810FA);
+            ">
+                        Top Sellers
+                    </div>
+
+                    <div class="p-3">
+
+                        <!-- ITEM TEMPLATE -->
+                        <!-- ITEM 1 -->
+                        <div class="d-flex align-items-center justify-content-between px-0 py-1">
+
+                            <!-- LEFT GROUP -->
+                            <div class="d-flex align-items-center gap-2">
+
+                                <!-- Rank Circle -->
+                                <div class="d-flex align-items-center justify-content-center color-white fw-semibold fs-6 rounded-4 text-white" style="
+                            width:36px; height:36px;
+                            background:#AD46FF;
+                        ">
+                                    1
+                                </div>
+
+                                <!-- Avatar + Text -->
+                                <div class="d-flex align-items-center gap-2">
+
+                                    <img src="~/img/Image (Adebayo Fashion).png" class="rounded-4" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Adebayo Fashion</div>
+                                        <div class="small text-secondary">Fashion & Clothing</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- RIGHT -->
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦12</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 2 -->
+                        <div class="d-flex align-items-center justify-content-between px-0 py-1">
+
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex align-items-center justify-content-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#AD46FF;
+                        ">
+                                    2
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img class="rounded-4" src="~/img/Image (TechHub Nigeria).png" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">TechHub Nigeria</div>
+                                        <div class="small text-secondary">Electronics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦8.9</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 3 -->
+                        <div class="d-flex align-items-center justify-content-between px-0 py-1">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex align-items-center justify-content-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#AD46FF;
+                        ">
+                                    3
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (BeautyGlow Store).png" class="rounded-4" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">BeautyGlow Store</div>
+                                        <div class="small text-secondary">Beauty & Cosmetics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦6.8</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 4 -->
+                        <div class="d-flex align-items-center justify-content-between px-0 py-1">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex align-items-center justify-content-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#AD46FF;
+                        ">
+                                    4
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (HomeDecor Plus).png" class="rounded-4" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">HomeDecor Plus</div>
+                                        <div class="small text-secondary">Home & Living</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦5.4</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 5 -->
+                        <div class="d-flex align-items-center justify-content-between px-0 py-1">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex align-items-center justify-content-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#AD46FF;
+                        ">
+                                    5
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (African Crafts).png" class="rounded-4" style="width:20px; height:20px;" />
+                                    <div>
+                                        <div class="fw-semibold fs-6">African Crafts</div>
+                                        <div class="small text-secondary">Arts & Crafts</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦4.6</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <a href="#" class="small fw-semibold" style="color:#AD46FF;">
+                                View All Sellers →
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====================== TOP CELEBRITIES ====================== -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm rounded-4 overflow-hidden">
+                    <div class="text-white fw-semibold fs-4 color-white px-1 px-2" style="background:linear-gradient(90deg, #F6339A, #E60076); ">
+                        Top Celebrities
+                    </div>
+
+                    <div class="p-2">
+
+                        <!-- ITEM TEMPLATE -->
+                        <!-- ITEM 1 -->
+                        <div class="d-flex justify-content-between align-items-center py-1 px-0">
+
+                            <!-- LEFT GROUP -->
+                            <div class="d-flex align-items-center gap-2">
+
+                                <!-- Rank Circle -->
+                                <div class="d-flex justify-content-center align-items-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#F6339A;">
+                                    1
+                                </div>
+
+                                <!-- Avatar + Text -->
+                                <div class="d-flex align-items-center gap-2">
+
+                                    <img class="rounded-4" src="Image (Burna Boy).png" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Burna Boy</div>
+                                        <div class="small text-secondary">Fashion & Clothing</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- RIGHT -->
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦12</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 2 -->
+                        <div class="d-flex justify-content-between align-items-center py-1 px-0">
+
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex justify-content-center align-items-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#F6339A;
+                        ">
+                                    2
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img class="rounded-4" src="~/img/Image (Genevieve Nnaji).png" style="width:20px; height:20px;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Genevieve Nnaji</div>
+                                        <div class="small text-secondary">Electronics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦8.9</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 3 -->
+                        <div class="d-flex justify-content-between align-items-center py-1 px-0">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex justify-content-center align-items-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#F6339A;
+                        ">
+                                    3
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (Davido).png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Davido</div>
+                                        <div class="small text-secondary">Beauty & Cosmetics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦6.8</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 4 -->
+                        <div class="d-flex justify-content-between align-items-center py-1 px-0">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex justify-content-center align-items-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#F6339A;
+                        ">
+                                    4
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (Tiwa Savage).png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Tiwa Savage</div>
+                                        <div class="small text-secondary">Home & Living</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="text-end">
+                                <div class="fw-semibold fs-6">₦5.4</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 5 -->
+                        <div class="d-flex justify-content-between align-items-center py-1 px-0">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="d-flex justify-content-center align-items-center rounded-4 text-white fw-semibold fs-6" style="
+                            width:36px; height:36px;
+                            background:#F6339A;
+                        ">
+                                    5
+                                </div>
+
+                                <div class="d-flex align-items-center gap-2">
+                                    <img src="~/img/Image (Tiwa Savage).png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">Funke Akindele</div>
+                                        <div class="small text-secondary">Arts & Crafts</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦4.6</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <div style="text-align:center; margin-top:12px;">
+                            <a href="#" style="font-size:13px; font-weight:600; color:#F6339A;">
+                                View All Sellers →
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====================== TOP CREATORS ====================== -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm rounded-4 overflow-hidden">
+                    <div style="
+                padding:14px 20px;
+                color:#fff;
+                font-weight:600;
+                font-size:16px;
+                background:linear-gradient(90deg, #00C950, #00A63E);
+            ">
+                        Top Creators
+                    </div>
+
+                    <div style="padding:18px;">
+
+                        <!-- ITEM TEMPLATE -->
+                        <!-- ITEM 1 -->
+                        <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    padding:10px 0;
+                ">
+
+                            <!-- LEFT GROUP -->
+                            <div style="display:flex; align-items:center; gap:16px;">
+
+                                <!-- Rank Circle -->
+                                <div style="
+                            width:36px; height:36px;
+                            border-radius:50%;
+                            background:#00C950;
+                            color:#fff;
+                            display:flex; align-items:center; justify-content:center;
+                            font-weight:600; font-size:14px;
+                        ">
+                                    1
+                                </div>
+
+                                <!-- Avatar + Text -->
+                                <div style="display:flex; align-items:flex-start; gap:12px;">
+
+                                    <img src="~/img/chef.png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">ChefNaija</div>
+                                        <div class="small text-secondary">Fashion & Clothing</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- RIGHT -->
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦12</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 2 -->
+                        <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    padding:10px 0;
+                ">
+
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <div style="
+                            width:36px; height:36px;
+                            border-radius:50%;
+                            background:#00C950;
+                            color:#fff;
+                            display:flex; align-items:center; justify-content:center;
+                            font-weight:600; font-size:14px;
+                        ">
+                                    2
+                                </div>
+
+                                <div style="display:flex; align-items:flex-start; gap:12px;">
+                                    <img src="~/img/FitnessWithAda.png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">FitnessWithAda</div>
+                                        <div class="small text-secondary">Electronics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦8.9</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 3 -->
+                        <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    padding:10px 0;
+                ">
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <div style="
+                            width:36px; height:36px;
+                            border-radius:50%;
+                            background:#00C950;
+                            color:#fff;
+                            display:flex; align-items:center; justify-content:center;
+                            font-weight:600; font-size:14px;
+                        ">
+                                    3
+                                </div>
+
+                                <div style="display:flex; align-items:flex-start; gap:12px;">
+                                    <img src="~/img/TechReview.png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">TechReviewNG</div>
+                                        <div class="small text-secondary">Beauty & Cosmetics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦6.8</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 4 -->
+                        <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    padding:10px 0;
+                ">
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <div style="
+                            width:36px; height:36px;
+                            border-radius:50%;
+                            background:#00C950;
+                            color:#fff;
+                            display:flex; align-items:center; justify-content:center;
+                            font-weight:600; font-size:14px;
+                        ">
+                                    4
+                                </div>
+
+                                <div style="display:flex; align-items:flex-start; gap:12px;">
+                                    <img src="~/img/MakeUp.png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">MakeupByTola</div>
+                                        <div class="small text-secondary">Home & Living</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦5.4</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 5 -->
+                        <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    padding:10px 0;
+                ">
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <div style="
+                            width:36px; height:36px;
+                            border-radius:50%;
+                            background:#00C950;
+                            color:#fff;
+                            display:flex; align-items:center; justify-content:center;
+                            font-weight:600; font-size:14px;
+                        ">
+                                    5
+                                </div>
+
+                                <div style="display:flex; align-items:flex-start; gap:12px;">
+                                    <img src="~/img/Gaming.png" style="width:20px; height:20px; border-radius:50%;" />
+
+                                    <div>
+                                        <div class="fw-semibold fs-6">GamingWithKay</div>
+                                        <div class="small text-secondary">Arts & Crafts</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="text-align:right;">
+                                <div class="fw-semibold fs-6">₦4.6</div>
+                                <div class="small text-secondary">⭐ 4.4M</div>
+                            </div>
+                        </div>
+
+                        <div style="text-align:center; margin-top:12px;">
+                            <a href="#" class="fw-semibold fs-6 t-green">
+                                View All Sellers →
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="kpi-wrapper" style="border-radius: 16px;
+    padding: 24px;
+    background: #ffffff;">
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+
+                <div>
+                    <div style="font-size:15px; font-weight:600; color:#333;">
+                        Key performance indicators
+                    </div>
+                    <div style="font-size:12px; color:#8b8b8b; margin-top:2px;">
+                        Daily,weekly,and monthly comparisons
+                    </div>
+                </div>
+
+                <!-- TABS -->
+                <div style="display:flex; gap:8px;">
+                    <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#ff0f6c; color:#fff; cursor:pointer;">
+                        Daily
+                    </div>
+                    <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#fff; color:#555; cursor:pointer;">
+                        Weekly
+                    </div>
+                    <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#fff; color:#555; cursor:pointer;">
+                        Monthly
+                    </div>
+                </div>
+            </div>
+
+            <div class="kpi-grid">
+
+                <!-- GMV -->
+                <div class="kpi-card bg-gmv">
+                    <div class="kpi-card-title t-green"><img src="SV.png" width="20" height="20" /> GMV</div>
+                    <div class="kpi-value t-green">₦3.46M</div>
+                    <div class="kpi-stat t-green">vs Yesterday: 15.7% ↑</div>
+                    <div class="kpi-stat t-green">Week: ₦18M</div>
+                    <div class="kpi-stat t-green">Month: ₦34.5M</div>
+                </div>
+
+                <!-- Deposits -->
+                <div class="kpi-card bg-deposits">
+                    <div class="kpi-card-title t-blue"><img src="DOP.png" width="20" height="20" /> Deposits</div>
+                    <div class="kpi-value t-blue">₦8.92M</div>
+                    <div class="kpi-stat t-blue">vs Yesterday: 16.6% ↑</div>
+                    <div class="kpi-stat t-blue">Week: ₦45M</div>
+                    <div class="kpi-stat t-blue">Month: ₦90M</div>
+                </div>
+
+                <!-- Withdrawals -->
+                <div class="kpi-card bg-withdraw">
+                    <div class="kpi-card-title t-orange"><img src="WT.png" width="20" height="20" /> Withdrawals</div>
+                    <div class="kpi-value t-orange">₦6.78M</div>
+                    <div class="kpi-stat t-orange">vs Yesterday: 24.9% ↑</div>
+                    <div class="kpi-stat t-orange">Week: ₦34M</div>
+                    <div class="kpi-stat t-orange">Month: ₦50M</div>
+                </div>
+
+                <!-- Orders -->
+                <div class="kpi-card bg-orders">
+                    <div class="kpi-card-title t-purple"><img src="OO.png" width="20" height="20" /> Orders</div>
+                    <div class="kpi-value t-purple">342</div>
+                    <div class="kpi-stat t-purple">vs Yesterday: 14.8% ↑</div>
+                    <div class="kpi-stat t-purple">Week: 1,856</div>
+                    <div class="kpi-stat t-purple">Month: 7,823</div>
+                </div>
+
+                <!-- Active Users -->
+                <div class="kpi-card bg-active-users">
+                    <div class="kpi-card-title t-blue"><img src="AA.C.png" width="20" height="20" /> Active Users</div>
+                    <div class="kpi-value t-blue">12,234</div>
+                    <div class="kpi-stat t-blue">vs Yesterday: 3.0% ↑</div>
+                    <div class="kpi-stat t-blue">Week: 45.7K</div>
+                    <div class="kpi-stat t-blue">Month: 89.2K</div>
+                </div>
+
+                <!-- Sellers/Creators -->
+                <div class="kpi-card bg-sellers-creators">
+                    <div class="kpi-card-title t-pink"><img src="Selector.png" width="20" height="20" /> Sellers/Creators</div>
+                    <div class="kpi-value t-pink">456</div>
+                    <div class="kpi-stat t-pink">vs Yesterday: 5.1% ↑</div>
+                    <div class="kpi-stat t-pink">Week: 1,234</div>
+                    <div class="kpi-stat t-pink">Month: 2,345</div>
+                </div>
+
+                <!-- AOV -->
+                <div class="kpi-card bg-aov">
+                    <div class="kpi-card-title t-teal"><img src="AOV.png" width="20" height="20" /> AOV</div>
+                    <div class="kpi-value t-teal">₦10.1K</div>
+                    <div class="kpi-stat t-teal">vs Yesterday: 0.8% ↑</div>
+                    <div class="kpi-stat t-teal">Week: ₦10.2K</div>
+                    <div class="kpi-stat t-teal">Month: ₦10.0K</div>
+                </div>
+
+                <!-- CAC -->
+                <div class="kpi-card bg-cac">
+                    <div class="kpi-card-title t-yellow"><img src="CA.png" width="20" height="20" /> CAC</div>
+                    <div class="kpi-value t-yellow">₦2.45K</div>
+                    <div class="kpi-stat t-yellow">vs Yesterday: 2.9% ↑</div>
+                    <div class="kpi-stat t-yellow">Week: ₦2.51K</div>
+                    <div class="kpi-stat t-yellow">Month: 48K</div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="row mt-4 rounded-4">
+
+        <!-- SYSTEM ALERTS -->
+        <div class="col-md-6 card p-0">
+            <div class="card-header alert-header">
+                <p class="text-white m-0">
+                    <img src="~/img/Alert.png" /> System Alerts
+                </p>
+                <img src="3 Active.png" />
+            </div>
+
+            <div class="card-body p-3">
+
+                <div class="alert-item">
+                    <p class="alert-title"><img src="~/img/Payment.png"> Payment Gateway Latency</p>
+                    <p class="alert-desc">
+                        Paystack response time increased to 3.5s (threshold: 2s)
+                    </p>
+                    <div class="alert-footer">
+                        <p class="m-0">2 mins ago</p>
+                        <a href="" class="alert-link">View details</a>
+                    </div>
+                </div>
+
+                <div class="alert-item">~/img/
+                    <p class="alert-title"><img src="~/img/review.png"> Pending KYC Reviews</p>
+                    <p class="alert-desc">
+                        67 KYC applications awaiting review (23 sellers, 34 creators, 10 celebrities)
+                    </p>
+                    <div class="alert-footer">
+                        <p class="m-0">15 mins ago</p>
+                        <a href="" class="alert-link">View details</a>
+                    </div>
+                </div>
+
+                <div class="alert-item">
+                    <p class="alert-title"><img src="~/img/review.png"> Flagged Content</p>
+                    <p class="alert-desc">
+                        23 items flagged for review (12 products, 8 streams, 3 user profiles)
+                    </p>
+                    <div class="alert-footer">
+                        <p class="m-0">2 hours ago</p>
+                        <a href="" class="alert-link">View details →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RECENT ACTIVITY -->
+        <div class="col-md-6 card p-0">
+            <div class="card-header activity-header">
+                <p class="text-white m-0">
+                    <img src="~/img/recent.png" /> Recent Activity
+                </p>
+                <img src="Live (4).png" />
+            </div>
+
+            <div class="card-body">
+
+                <div class="activity-item activity-neutral">
+                    <img src="~/img/Reg.png" class="activity-icon">
+                    <div class="ms-2">
+                        <p class="activity-title">New Seller Registered</p>
+                        <p class="activity-desc">Fashion Empire Store completed registration</p>
+                        <p class="activity-time">2 mins ago</p>
+                    </div>
+                </div>
+
+                <div class="activity-item activity-warning">
+                    <img src="~/img/High.png" class="activity-icon">
+                    <div class="ms-2">
+                        <p class="activity-title">High-Value Order Placed</p>
+                        <p class="activity-desc">
+                            Order #ORD-2025-5678 - ₦456,000 by Chioma Eze
+                        </p>
+                        <p class="activity-time">5 mins ago</p>
+                    </div>
+                </div>
+
+                <div class="activity-item activity-warning">
+                    <img src="~/img/Flagged.png" class="activity-icon">
+                    <div class="ms-2">
+                        <p class="activity-title">Stream flagged</p>
+                        <p class="activity-desc">
+                            Live stream "Fashion Sale 2025" reported by 3 users
+                        </p>
+                        <p class="activity-time">8 mins ago</p>
+                    </div>
+                </div>
+
+                <div class="activity-item activity-warning">
+                    <img src="~/img/kyc.png" class="activity-icon">
+                    <div class="ms-2">
+                        <p class="activity-title">KYC Approved</p>
+                        <p class="activity-desc">
+                            Fashion Empire Store completed registration
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    </div>
+
+    <div style="margin-top:25px;">
+
+        <!-- HEADER -->
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+
+            <div>
+                <div style="font-size:15px; font-weight:600; color:#333;">
+                    Revenue Overview
+                </div>
+                <div style="font-size:12px; color:#8b8b8b; margin-top:2px;">
+                    Total revenue and commission trends
+                </div>
+            </div>
+
+            <!-- TABS -->
+            <div style="display:flex; gap:8px;">
+                <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#ff0f6c; color:#fff; cursor:pointer;">
+                    Revenue
+                </div>
+                <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#fff; color:#555; cursor:pointer;">
+                    Orders
+                </div>
+                <div style="padding:6px 14px; border-radius:14px; font-size:13px; font-weight:500;
+                        border:1px solid #e4e4e4; background:#fff; color:#555; cursor:pointer;">
+                    Users
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN BOX -->
+        <div style="
+        height:260px;
+        width:100%;
+        border:1px solid #e4e4e4;
+        border-radius:12px;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        color:#a0a0a0;
+    ">
+            <!-- ICON PLACEHOLDER -->
+            <div style="margin-bottom:8px;">
+
+                <img src="vi.png" style="width:40px; opacity:0.5;">
+            </div>
+
+            <div style="font-size:14px; font-weight:500; color:#666;">
+                Revenue chart visualization
+            </div>
+            <div style="font-size:12px; color:#9b9b9b; margin-top:3px;">
+                Real-time data from analytics engine
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+
+    </div>
+
+
+</main>
+
